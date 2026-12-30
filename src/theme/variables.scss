@@ -1,2 +1,108 @@
-// For information on how to create your own theme, please refer to:
-// https://ionicframework.com/docs/theming/
+// Tema de ION Weather. Los valores salen de la lámina «Átomos» del diseño en Figma.
+// Los componentes usan estas variables, nunca colores escritos a mano.
+
+:root {
+  --ion-font-family: 'Archivo Variable', sans-serif;
+
+  --ion-color-primary: #0b57c2;
+  --ion-color-primary-rgb: 11, 87, 194;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #0a4dab;
+  --ion-color-primary-tint: #2368c8;
+
+  --ion-color-secondary: #ffc233;
+  --ion-color-secondary-rgb: 255, 194, 51;
+  --ion-color-secondary-contrast: #10233a;
+  --ion-color-secondary-contrast-rgb: 16, 35, 58;
+  --ion-color-secondary-shade: #e0ab2d;
+  --ion-color-secondary-tint: #ffc847;
+
+  --ion-color-medium: #4a5d73;
+  --ion-color-medium-rgb: 74, 93, 115;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #415265;
+  --ion-color-medium-tint: #5c6d81;
+
+  // Cabecera azul de las pantallas
+  --app-hero-background: #0b57c2;
+  --app-hero-color: #ffffff;
+
+  // Iconos del cielo
+  --app-sky-sun: #c98000;
+  --app-sky-cloud: #64788d;
+  --app-sky-rain: #0b57c2;
+  --app-sky-moon: #4a5d73;
+
+  // Escala del índice UV
+  --app-uv-low: #2e7d32;
+  --app-uv-low-contrast: #ffffff;
+  --app-uv-moderate: #f2c200;
+  --app-uv-moderate-contrast: #10233a;
+  --app-uv-high: #e8730c;
+  --app-uv-high-contrast: #10233a;
+  --app-uv-very-high: #c62828;
+  --app-uv-very-high-contrast: #ffffff;
+  --app-uv-extreme: #6a3fa0;
+  --app-uv-extreme-contrast: #ffffff;
+}
+
+// Con .md y .ios para ganar a la paleta oscura que Ionic importa en global.scss
+:root,
+:root.md,
+:root.ios {
+  --ion-background-color: #edf2f7;
+  --ion-background-color-rgb: 237, 242, 247;
+  --ion-text-color: #10233a;
+  --ion-text-color-rgb: 16, 35, 58;
+  --ion-border-color: #d5dee8;
+  --ion-item-background: #ffffff;
+  --ion-card-background: #ffffff;
+  --ion-tab-bar-background: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ion-color-primary: #8dbbff;
+    --ion-color-primary-rgb: 141, 187, 255;
+    --ion-color-primary-contrast: #0b1624;
+    --ion-color-primary-contrast-rgb: 11, 22, 36;
+    --ion-color-primary-shade: #7ca5e0;
+    --ion-color-primary-tint: #98c2ff;
+
+    --ion-color-secondary: #ffc233;
+    --ion-color-secondary-rgb: 255, 194, 51;
+    --ion-color-secondary-contrast: #10233a;
+    --ion-color-secondary-contrast-rgb: 16, 35, 58;
+    --ion-color-secondary-shade: #e0ab2d;
+    --ion-color-secondary-tint: #ffc847;
+
+    --ion-color-medium: #a9bacb;
+    --ion-color-medium-rgb: 169, 186, 203;
+    --ion-color-medium-contrast: #0b1624;
+    --ion-color-medium-contrast-rgb: 11, 22, 36;
+    --ion-color-medium-shade: #95a4b3;
+    --ion-color-medium-tint: #b2c1d0;
+
+    --app-hero-background: #0a3f8c;
+
+    --app-sky-sun: #ffc233;
+    --app-sky-cloud: #a9bacb;
+    --app-sky-rain: #8dbbff;
+    --app-sky-moon: #d5dee8;
+  }
+
+  :root,
+  :root.md,
+  :root.ios {
+    --ion-background-color: #0b1624;
+    --ion-background-color-rgb: 11, 22, 36;
+    --ion-text-color: #edf3f9;
+    --ion-text-color-rgb: 237, 243, 249;
+    --ion-border-color: #2c4058;
+    --ion-item-background: #16273a;
+    --ion-card-background: #16273a;
+    --ion-tab-bar-background: #16273a;
+  }
+}
