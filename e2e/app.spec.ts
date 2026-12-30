@@ -1,6 +1,7 @@
 import { expect, test } from '@playwright/test';
 
-test('visits the app root url', async ({ page }) => {
+test('abre la página de inicio', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('#container')).toContainText('Ready to create an app?');
+  await expect(page).toHaveURL(/\/home$/);
+  await expect(page.locator('app-home ion-title')).toContainText('ION Weather');
 });
